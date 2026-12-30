@@ -13,7 +13,7 @@ function withBasePath(items) {
   }));
 }
 
-async function requestItems(endpoint, key, fallback) {
+async function requestItems(endpoint, fallback) {
   try {
     const res = await fetch(`/api/${endpoint}`);
     if (res.ok) {
@@ -37,15 +37,15 @@ export async function fetchProfile() {
 }
 
 export function fetchBooks() {
-  return requestItems('books', 'books', catalog.books);
+  return requestItems('books', catalog.books);
 }
 
 export function fetchReviews() {
-  return requestItems('reviews', 'reviews', catalog.reviews);
+  return requestItems('reviews', catalog.reviews);
 }
 
 export function fetchBlogs() {
-  return requestItems('blogs', 'blogs', catalog.blogs);
+  return requestItems('blogs', catalog.blogs);
 }
 
 export async function subscribeNewsletter(email) {
