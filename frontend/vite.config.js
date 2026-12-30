@@ -1,6 +1,8 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
+  // GitHub Pages serves project sites from /<repository-name>/.
+  base: '/V_books/',
   appType: 'spa',
   server: {
     host: '127.0.0.1',
