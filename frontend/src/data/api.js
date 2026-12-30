@@ -1,47 +1,51 @@
-const DEFAULT_PROFILE = {
-  name: 'Velmurugan V',
-  handle: 'Velmuruganvaradharaj1122',
-  url: 'https://github.com/Velmuruganvaradharaj1122',
-  linkedin: 'https://www.linkedin.com/in/velmuruganv11/',
-  email: 'velmuruganvaradharaj@gmail.com',
-  role: 'Software Development Engineer (SDE-1) at Walkaroo International',
-  location: 'Coimbatore, Tamil Nadu, India',
-  stats: {
-    repos: 62,
-    followers: 7,
-    contributions: 179,
-  },
-};
+import catalog from '../../../backend/data/catalog.json';
+
+const DEFAULT_PROFILE = catalog.profile;
+
+function withBasePath(items) {
+  return items.map((item) => ({
+    ...item,
+    ...(item.image ? {
+      image: item.image.startsWith('http')
+        ? item.image
+        : `${import.meta.env.BASE_URL}${item.image.replace(/^\\/+/, '')}`,
+    } : {}),
+  }));
+}
+
+async function requestItems(endpoint, key, fallback) {
+  try {
+    const res = await fetch(`/api/${endpoint}`);
+    if (res.ok) {
+      const data = await res.json();
+      if (Array.isArray(data.items)) return withBasePath(data.items);
+    }
+  } catch {
+    // GitHub Pages is static, so use the bundled catalog below.
+  }
+  return withBasePath(fallback);
+}
 
 export async function fetchProfile() {
   try {
     const res = await fetch('/api/profile');
     if (res.ok) return await res.json();
   } catch {
-    // fallback below
+    // Static profile fallback below.
   }
   return DEFAULT_PROFILE;
 }
 
-export async function fetchBooks() {
-  const res = await fetch('/api/books');
-  if (!res.ok) throw new Error('Unable to load books.');
-  const data = await res.json();
-  return data.items || [];
+export function fetchBooks() {
+  return requestItems('books', 'books', catalog.books);
 }
 
-export async function fetchReviews() {
-  const res = await fetch('/api/reviews');
-  if (!res.ok) throw new Error('Unable to load reviews.');
-  const data = await res.json();
-  return data.items || [];
+export function fetchReviews() {
+  return requestItems('reviews', 'reviews', catalog.reviews);
 }
 
-export async function fetchBlogs() {
-  const res = await fetch('/api/blogs');
-  if (!res.ok) throw new Error('Unable to load blogs.');
-  const data = await res.json();
-  return data.items || [];
+export function fetchBlogs() {
+  return requestItems('blogs', 'blogs', catalog.blogs);
 }
 
 export async function subscribeNewsletter(email) {
@@ -52,7 +56,7 @@ export async function subscribeNewsletter(email) {
   });
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {
-    throw new Error(data.error || 'Subscription failed.');
+    throw new Error(data.error || 'Newsletter signup needs the V’Books API server.');
   }
   return data;
 }
@@ -65,7 +69,7 @@ export async function loginUser(email, password) {
   });
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {
-    throw new Error(data.error || 'Sign-in failed.');
+    throw new Error(data.error || 'Sign-in needs the V’Books API server.');
   }
   return data;
 }
