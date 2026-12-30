@@ -8,7 +8,7 @@ function withBasePath(items) {
     ...(item.image ? {
       image: item.image.startsWith('http')
         ? item.image
-        : `${import.meta.env.BASE_URL}${item.image.replace(/^\\/+/, '')}`,
+        : `${import.meta.env.BASE_URL}${item.image.replace(/^\/+/, '')}`,
     } : {}),
   }));
 }
