@@ -91,11 +91,11 @@ let searchDebounce = null;
 
 function normalizePath(pathname) {
   let path = String(pathname || '/');
-  const basePath = import.meta.env.BASE_URL.replace(/\\/+$/, '');
+  const basePath = import.meta.env.BASE_URL.replace(/\/+$/, '');
   if (basePath && (path === basePath || path.startsWith(`${basePath}/`))) {
     path = path.slice(basePath.length) || '/';
   }
-  return path.replace(/\\/+$/, '') || '/';
+  return path.replace(/\/+$/, '') || '/';
 }
 
 function publicPath(path) {
