@@ -1,0 +1,289 @@
+{
+  "profile": {
+    "name": "Velmurugan V",
+    "handle": "Velmuruganvaradharaj1122",
+    "url": "https://github.com/Velmuruganvaradharaj1122",
+    "linkedin": "https://www.linkedin.com/in/velmuruganv11/",
+    "email": "velmuruganvaradharaj@gmail.com",
+    "role": "Software Development Engineer (SDE-1) at Walkaroo International",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "stats": {
+      "repos": 62,
+      "followers": 7,
+      "contributions": 179
+    }
+  },
+  "books": [
+    {
+      "id": "spiderman",
+      "title": "Spider-Man Comic",
+      "author": "Marvel Classics",
+      "category": "Comics",
+      "rating": 4.8,
+      "pages": 164,
+      "year": 2024,
+      "featured": true,
+      "arrival": true,
+      "image": "/assets/images/book-1.webp",
+      "price": 14.99,
+      "originalPrice": 24.99,
+      "summary": "Swing through New York City in this iconic collector's edition following Peter Parker's earliest triumphs, impossible choices, and timeless sense of responsibility.",
+      "excerpt": "With the evening rain glazing the rooftops of Midtown, Peter adjusted his web-shooters one last time. Somewhere below, the city pulsed with a million stories — and tonight, one of them needed a hero."
+    },
+    {
+      "id": "dragon-ball-z",
+      "title": "Dragon Ball Z Vol. 1",
+      "author": "Akira Toriyama",
+      "category": "Manga",
+      "rating": 4.9,
+      "pages": 208,
+      "year": 2024,
+      "featured": true,
+      "arrival": true,
+      "image": "/assets/images/book-2.webp",
+      "price": 11.99,
+      "originalPrice": 19.99,
+      "summary": "Goku's peaceful life is shattered when a mysterious Saiyan warrior arrives on Earth, launching one of the greatest action sagas in manga history.",
+      "excerpt": "Across the quiet valley, the scouter chimed twice. A power level unlike anything on record was approaching fast, carrying with it the echoes of a forgotten homeworld."
+    },
+    {
+      "id": "your-name",
+      "title": "Your Name",
+      "author": "Makoto Shinkai",
+      "category": "Romance",
+      "rating": 4.9,
+      "pages": 256,
+      "year": 2023,
+      "featured": true,
+      "arrival": true,
+      "image": "/assets/images/book-3.webp",
+      "price": 13.5,
+      "originalPrice": 21.0,
+      "summary": "Two strangers — a small-town girl and a Tokyo student — mysteriously swap bodies across distance and time, forging a bond neither can afford to forget.",
+      "excerpt": "Even before I knew your name, I found myself searching crowded trains at dusk, waiting for a memory that slipped away every morning just after waking."
+    },
+    {
+      "id": "if-we-ever-meet-again",
+      "title": "If We Ever Meet Again",
+      "author": "Ana Huang",
+      "category": "Romance",
+      "rating": 4.6,
+      "pages": 312,
+      "year": 2023,
+      "featured": true,
+      "arrival": true,
+      "image": "/assets/images/book-4.webp",
+      "price": 12.99,
+      "originalPrice": 18.99,
+      "summary": "A heartfelt story of second chances, studying abroad in Shanghai, and two people crossing paths years apart with unfinished feelings.",
+      "excerpt": "Some cities hold onto the versions of us we left behind. When the neon lights flickered on over the Bund, five years collapsed into a single breath."
+    },
+    {
+      "id": "koi-to-natsu-tsubaki",
+      "title": "Koi to Natsu Tsubaki",
+      "author": "Yuki Sato",
+      "category": "Manga",
+      "rating": 4.5,
+      "pages": 192,
+      "year": 2024,
+      "featured": true,
+      "arrival": true,
+      "image": "/assets/images/book-5.webp",
+      "price": 10.99,
+      "originalPrice": 16.5,
+      "summary": "A tender slice-of-life manga set during a sunlit summer coastal holiday, capturing quiet friendships and fleeting memories.",
+      "excerpt": "Beneath the camellia tree where the breeze smelled faintly of salt, we promised to finish our sketches before the cicadas fell silent."
+    },
+    {
+      "id": "it-ends-with-us",
+      "title": "It Ends with Us",
+      "author": "Colleen Hoover",
+      "category": "Fiction",
+      "rating": 4.8,
+      "pages": 384,
+      "year": 2024,
+      "featured": true,
+      "arrival": true,
+      "deal": true,
+      "image": "/assets/images/book-6.webp",
+      "price": 9.99,
+      "originalPrice": 19.99,
+      "summary": "Our Deal of the Day pick: a deeply moving contemporary novel about courage, resilience, and choosing the future you deserve.",
+      "excerpt": "Standing on the balcony above Boston, she finally understood that the bravest chapter of any story is the one where you choose yourself."
+    },
+    {
+      "id": "unhinged",
+      "title": "Unhinged",
+      "author": "Stephane G.",
+      "category": "Thriller",
+      "rating": 4.4,
+      "pages": 298,
+      "year": 2024,
+      "featured": true,
+      "arrival": true,
+      "image": "/assets/images/book-7.webp",
+      "price": 14.25,
+      "originalPrice": 22.0,
+      "summary": "A taut psychological thriller where an ordinary evening turns into a high-stakes game of truth, memory, and survival.",
+      "excerpt": "Every clue pointed back to the locked study, yet the handwritten note on the desk carried a date three days in the future."
+    },
+    {
+      "id": "twisted-love",
+      "title": "Twisted Love",
+      "author": "Ana Huang",
+      "category": "Romance",
+      "rating": 4.7,
+      "pages": 356,
+      "year": 2024,
+      "featured": true,
+      "arrival": true,
+      "image": "/assets/images/book-8.webp",
+      "price": 13.99,
+      "originalPrice": 21.99,
+      "summary": "Opposites collide in a dramatic page-turner filled with guarded secrets, sharp banter, and unexpected loyalty.",
+      "excerpt": "He kept the world behind carefully measured walls; she arrived with warm coffee, zero fear, and an unshakeable stubbornness."
+    },
+    {
+      "id": "ride-your-wave",
+      "title": "Ride Your Wave",
+      "author": "Masaaki Yuasa",
+      "category": "Fantasy",
+      "rating": 4.6,
+      "pages": 216,
+      "year": 2023,
+      "featured": true,
+      "arrival": true,
+      "image": "/assets/images/book-9.webp",
+      "price": 12.5,
+      "originalPrice": 18.0,
+      "summary": "An uplifting seaside tale weaving love, grief, and a touch of magic around the rhythm of ocean waves and song.",
+      "excerpt": "Every time she hummed that melody near the shoreline, the afternoon sunlight caught the water just right, as if the ocean were listening back."
+    },
+    {
+      "id": "love-after-love",
+      "title": "Love After Love",
+      "author": "Ingrid Persaud",
+      "category": "Fiction",
+      "rating": 4.7,
+      "pages": 336,
+      "year": 2024,
+      "featured": true,
+      "arrival": true,
+      "image": "/assets/images/book-10.webp",
+      "price": 15.0,
+      "originalPrice": 23.0,
+      "summary": "An unforgettable family portrait filled with warmth, humor, and tenderness about the unconventional bonds that hold us together.",
+      "excerpt": "Dinner was never just food in that house; it was how forgiveness was served, warm and generous, around a crowded wooden table."
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "name": "Sharma",
+      "role": "Avid Reader",
+      "rating": 4.5,
+      "image": "/assets/images/pic-1.png",
+      "quote": "I absolutely love this platform! It feels like having an entire library at my fingertips. The collection spans classics to modern hits, the interface is intuitive, and the Deal of the Day offers helped me build a great reading list at half the price."
+    },
+    {
+      "id": "rev-2",
+      "name": "Riya",
+      "role": "Book Club Host",
+      "rating": 5.0,
+      "image": "/assets/images/pic-2.png",
+      "quote": "I always struggled to find a platform that matched my reading habits, and V'Books ticks every box. The collection is well curated, bookmarking progress is effortless, and our weekend book club discovers new titles here every week."
+    },
+    {
+      "id": "rev-3",
+      "name": "Saravana",
+      "role": "Software Engineer",
+      "rating": 4.5,
+      "image": "/assets/images/pic-3.png",
+      "quote": "Having quick access to manga, fiction, and thrillers on my phone and laptop makes commuting so much better. The search, category filtering, and clean reading preview experience are super fast."
+    },
+    {
+      "id": "rev-4",
+      "name": "Dharsha",
+      "role": "Literature Student",
+      "rating": 5.0,
+      "image": "/assets/images/pic-4.png",
+      "quote": "The ultimate destination for every bookworm! I love switching between light and dark reading themes seamlessly across devices and exploring thoughtful articles in the blog section."
+    },
+    {
+      "id": "rev-5",
+      "name": "Nisha",
+      "role": "Designer",
+      "rating": 4.8,
+      "image": "/assets/images/pic-6.png",
+      "quote": "A treasure trove for book enthusiasts. The layout stays crisp and responsive on mobile, tablet, and widescreen monitors, and the Spotlight Tour made it effortless to discover every feature in seconds."
+    }
+  ],
+  "blogs": [
+    {
+      "id": "building-daily-reading-habit",
+      "title": "How to Build a 20-Minute Daily Reading Habit",
+      "author": "Velmurugan V",
+      "date": "2026-11-18",
+      "readTime": "4 min read",
+      "image": "/assets/images/blog-1.jpg",
+      "excerpt": "Small, consistent reading sessions beat marathon weekends. Here are five practical anchors to finish 20+ books a year.",
+      "content": [
+        "Most readers fail to reach their annual reading goals not because they lack interest, but because they wait for a mythical two-hour block of silence.",
+        "Start by attaching 20 minutes of reading to an existing cue: morning coffee, an afternoon commute, or the final stretch before sleep with dark mode enabled.",
+        "Keep a diverse mix on your shelf — pair one dense non-fiction title with a gripping thriller or manga volume so your mood always has an inviting doorway back to the page."
+      ]
+    },
+    {
+      "id": "why-manga-hooks-new-readers",
+      "title": "Why Manga & Graphic Novels Are Re-energizing Readers",
+      "author": "Riya Menon",
+      "date": "2026-10-29",
+      "readTime": "5 min read",
+      "image": "/assets/images/blog-2.jpg",
+      "excerpt": "Visual pacing, expressive framing, and serialized storytelling make manga an ideal entry point back into long-form reading.",
+      "content": [
+        "Graphic storytelling blends cinematic composition with tight dialogue. From action classics like Dragon Ball Z to heartfelt dramas like Koi to Natsu Tsubaki, readers experience immediate momentum.",
+        "For anyone returning after a reading slump, alternating between illustrated volumes and traditional novels lowers friction and keeps reading fun."
+      ]
+    },
+    {
+      "id": "choosing-your-next-comfort-read",
+      "title": "Curating Your Personal Weekend Reading Shelf",
+      "author": "Dharsha K",
+      "date": "2026-10-12",
+      "readTime": "3 min read",
+      "image": "/assets/images/blog-3.jpg",
+      "excerpt": "Balance romance, mystery, and literary fiction to keep your reading list vibrant across every season.",
+      "content": [
+        "Think of your reading list like a great playlist: tempo matters. Following an intense psychological thriller with a restorative coastal story gives each book room to breathe.",
+        "Use the Categories filter on V'Books to shortlist two picks for the weekend and bookmark favorites directly in your browser."
+      ]
+    },
+    {
+      "id": "digital-vs-print-reading",
+      "title": "Digital vs. Print: Designing Comfortable Screen Reading",
+      "author": "Saravana P",
+      "date": "2026-09-25",
+      "readTime": "4 min read",
+      "image": "/assets/images/blog-4.jpg",
+      "excerpt": "Typography scale, line spacing, and high-contrast dark themes make modern web reading gentler on the eyes.",
+      "content": [
+        "Comfortable digital reading comes down to restraint: generous line-height, predictable margins, muted glare, and zero distracting popups while you are immersed in a chapter.",
+        "Switch to Dark Mode from the topbar or Settings page whenever you read late at night for crisp, eye-friendly contrast."
+      ]
+    },
+    {
+      "id": "top-five-2026-picks",
+      "title": "Our Top 5 Reader Picks to Finish Before Year-End",
+      "author": "V'Books Editorial",
+      "date": "2026-09-08",
+      "readTime": "6 min read",
+      "image": "/assets/images/blog-5.jpg",
+      "excerpt": "From timeless anime adaptations to unforgettable contemporary dramas, these five titles topped our community ratings.",
+      "content": [
+        "Your Name continues to earn near-perfect community ratings for its poignant blend of wonder and longing.",
+        "It Ends with Us holds our Deal of the Day spotlight for its emotional honesty, alongside Ride Your Wave, Twisted Love, and Love After Love."
+      ]
+    }
+  ]
+}

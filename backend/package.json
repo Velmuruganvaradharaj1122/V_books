@@ -1,0 +1,15 @@
+{
+  "name": "vbooks-backend",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Express API and hardened production SPA server for V'Books",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
