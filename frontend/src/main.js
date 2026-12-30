@@ -90,7 +90,17 @@ let tour = null;
 let searchDebounce = null;
 
 function normalizePath(pathname) {
-  return String(pathname || '/').replace(/\/+$/, '') || '/';
+  let path = String(pathname || '/');
+  const basePath = import.meta.env.BASE_URL.replace(/\\/+$/, '');
+  if (basePath && (path === basePath || path.startsWith(`${basePath}/`))) {
+    path = path.slice(basePath.length) || '/';
+  }
+  return path.replace(/\\/+$/, '') || '/';
+}
+
+function publicPath(path) {
+  const route = normalizePath(path);
+  return `${import.meta.env.BASE_URL}${route === '/' ? '' : route.slice(1)}`;
 }
 
 function isKnownRoute(path) {
@@ -260,9 +270,9 @@ function navigate(path, { replace = false, skipScrollTop = false } = {}) {
   const targetPath = normalizePath(path);
   state.path = targetPath;
   if (replace) {
-    window.history.replaceState({}, '', targetPath);
-  } else if (window.location.pathname !== targetPath || window.location.search) {
-    window.history.pushState({}, '', targetPath);
+    window.history.replaceState({}, '', publicPath(targetPath));
+  } else if (window.location.pathname !== publicPath(targetPath) || window.location.search) {
+    window.history.pushState({}, '', publicPath(targetPath));
   }
   renderRouteView({ skipScrollTop });
 }
